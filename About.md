@@ -1,5 +1,5 @@
 ## About
-The Freesound-Sampler project was started by Prof. Dr. Robert Manzke, Philip Lamp and Niklas Wantrupp for the CTAG working group at the University of Apllied Sciences Kiel. The main goal was to evaluate the performance of the esp32 microcontroller with processing realtime audio. In the course of the project we realized, that the esp had more power than expected so we started implementing more and more features.
+The Freesound-Sampler project was started by Prof. Dr. Robert Manzke, Philip Lamp and Niklas Wantrupp for the CTAG working group at the University of Apllied Sciences Kiel. The main goal was to evaluate the performance of the esp32 microcontroller in processing realtime audio. In the course of the project we realized, that the esp had more power than expected so we started implementing more and more features.
 
 By the time writing the sampler has the following features:
 
