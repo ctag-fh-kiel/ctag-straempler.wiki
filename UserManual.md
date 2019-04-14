@@ -45,18 +45,87 @@ In the play menu one can select to edit all voice parameters. First choose the v
     - Set send level of voice for delay effect.
 
 #### Filter page
+In this page you can set the filter parameters for the active voice. The filter is implemented as a cascade of two 2nd order biquads, one as a lowpass one as a highpass, allowing for either low/ high or band pass characteristic. Parameters are filter *base frequency*, *filter bandwidth* and *filter Q*. 
+
 #### ADSR page
+In this page you can set the amplitude envelope of the active voice. The envelope is implemented as attack, decay, sustain, release generator. Set parameters such as *attack time*, *decay time*, *sustain level* and *release time*. 
+
 #### Playmodes page
+Here you can adjust the way, how your sample is played. 
+- single-shot, i.e. the sample plays through once, good e.g. for drums.
+- loop, i.e. the sample is looped.
+- ping pong, i.e. the sample is play forward and then reverse played.
+
+Start point is the position where sample playback starts once triggered. Loop end is loop end point, loop start is loop start point. Loop position moves the entire loop section.
 
 ### Effects
 
+#### Delay
+The delay is added to the sum output. Each voice can send a signal to the delay using the send level in the respective voice menu.
+
+The delay behaviour is *digital*, i.e. when changing the delay time, digital artifacts are audible. This can be used as a synthesis effect on its own, if desired.
+
+Mode allows to chose from a stereo delay, left / right position selected by pan, and a ping pong stereo delay, spread selected by pan. 
+
+Adjust the delay feedback, resulting in a longer tail.
+
+Adjust the delay volume, to tune the overall presence of the effect in the sum signal.
+
+#### External in
+Allows to insert an external audio in. A pending feature of Strämpler is to sample the incoming signal to SD-card and allow to upload to freesound as well as playback sampled files.
+
+At this point, the external signal can merely be added to the sum signal, adjusted in volume, panned and fed as send into the delay path.
+
+You may use the external functionality to mix another eurorack synth signal (it however will undergo a delay of one DSP buffer, which is approx. 1ms).
+
 ### CV Matrix
+This is one of the most powerful features of Strämpler. You can select almost any parameter destination to be modulated by external CV.
+
+- CV1+2 are hardwired for pitch control of voice 0+1, CV input ranges from -1.5V to +5V.
+- CV3+4 can be routed to arbitrary parameters, CV input ranges from -5V to +5V.
+- CV5-8 can be routed to arbitrary parameters, CV input ranges from 0V to +5V. Values can be adjusted without external input by using the knobs 5-8. Knobs can tweak CV input level and offset when external input voltage is applied.
+
+Amount in the CV matrix can be used to attenuate the CV signal.
+
+|CV Destination      | Description |
+|--------------------|-------------|
+|V0/1 Volume|Level of the voice during playback|
+|V0/1 Pan|Voice panning|
+|V0/1 PB Speed|Voice playback speed of voice ranging +/- 100%|
+|V0/1 Dist Drive|Voice distortion level (distortion must be enabled)|
+|V0/1 Dly Send|Voice send delay level|
+|V0/1 F. Base|Voice filter base frequency|
+|V0/1 F. Width|Voice filter bandwidth|
+|V0/1 F. Q|Voice filter resonance, Q|
+|V0/1 Attack|Voice ADSR attack time|
+|V0/1 Decay|Voice ADSR decay time|
+|V0/1 Sustain|Voice ADSR sustain level|
+|V0/1 Release|Voice ADSR release time|
+|V0/1 Start|Voice playback start position|
+|V0/1 Loop Start|Voice playback loop start position|
+|V0/1 Loop End|Voice playback loop end position|
+|Dly Time|Delay time|
+|Dly Pan|Delay pan|
+|Dly Feedback|Delay feedback, here a high CV corresponds to values slightly larger than 1, resulting in signal buildup|
+|Dly Volume|Delay volume|
 
 ## Slot menu
+In the slot menu you can assign a sample file to your voice. Choose either from freesound.org samples or user samples.
 
 ## Sample menu
+In this menu you can download samples.
+
+#### Freesound
+- Tag menu not implemented yet.
+- ID menu enter the unique identifier of your freesound sound.
+- Text menu not implemented yet.
+
+#### User
+If *user* is selected, you can discover your Strämpler using the MDNS name (it announces itself to your local network on WiFi access), current default name is http://ctag-modular . Just navigate with a host PC with your web browser to this address and Strämpler will tell you to upload your own sample files. Currently, only 16 bit signed int raw stereo files are supported. If you cannot access the module through your browser by entering above name you may need to enter its IP address assigned by your router, possibly your network has firewall restrictions.
 
 ## Preset menu
+tbd (Philip)
 
 ## More menu
+tbd (Philip)
 
