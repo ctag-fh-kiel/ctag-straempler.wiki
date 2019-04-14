@@ -3,11 +3,11 @@
 ## Why / what it is / features / details:
 See [readme.md]() of the source repository.
 
-## Get started
-See the [Getting Started](GettingStarted.md) guide.
-
 ## CTAG Strämpler User Manual
 See the [User Manual](UserManual).
+
+## Get started developing
+See the [Getting Started](GettingStarted.md) guide.
 
 ## Further links
 - [Demonstration videos on YouTube]()

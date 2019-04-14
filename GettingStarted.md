@@ -1,4 +1,4 @@
-# CTAG Strämpler Getting Started
+# CTAG Strämpler Get Started Developing
 
 ## Hardware
 Building your hardware will be explained in the [Wiki of the PCB repository]().
