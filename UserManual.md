@@ -9,7 +9,7 @@ Navigate all menus with the rotary encoder. Enter/leave a menu with either a lon
 tbd
 
 ## Configuration
-In order to be able to use the freesound.org connectivity and the custom sound upload option, you need to setup the WiFi connectivity of your module. You can do this by navigating to the ```more->settings``` menu.
+In order to be able to use the freesound.org connectivity and the custom sound upload option, you need to setup the WiFi connectivity of your module. You can do this by navigating to the ```More->Settings``` menu.
 - Set your WiFi SSID + password.
 - Obtain and set your [freesound.org access token](https://freesound.org/docs/api/authentication.html) in the configuration menu.
 
