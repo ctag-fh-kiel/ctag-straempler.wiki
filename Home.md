@@ -7,7 +7,7 @@ See [readme.md]() of the source repository.
 See the [User Manual](UserManual).
 
 ## Get started developing
-See the [Getting Started](GettingStarted.md) guide.
+See the [Getting Started](GettingStarted) guide.
 
 ## Further links
 - [Demonstration videos on YouTube]()
