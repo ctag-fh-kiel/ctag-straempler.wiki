@@ -1,1 +1,21 @@
-test123
+# CTAG Strämpler Home
+
+## Why / what it is / features / details:
+See [readme.md]() of the source repository.
+
+## Get started
+See the [Getting Started](GettingStarted.md) guide.
+
+## CTAG Strämpler User Manual
+See the [User Manual](UserManual).
+
+## Further links
+- [Demonstration videos on YouTube]()
+- [CTAG fork of Espressif ESP-IDF](https://github.com/ctag-fh-kiel/esp-idf)
+- [PCB source files](https://github.com/ctag-fh-kiel/esp32-eurorack-audio)
+- [TROLL8](https://github.com/ctag-fh-kiel/troll-8), another cool CTAG project.
+- [PCB manufacturing](https://jlcpcb.com/) company.
+- [Espressif ESP32 Wrover Chip (16MB flash, 8MB ram)](https://www.espressif.com/sites/default/files/documentation/espressif_products_ordering_information_en.pdf)
+- [Espressif ESP32 IDF](https://github.com/ctag-fh-kiel/esp-idf.git) (you may create your on development Virtual Box VM using our [vagrant provisioning files](https://github.com/ctag-fh-kiel/esp32-idf-vagrant)). Use our IDF fork, as some components need adaptations, such as fatfs for fastseeking.
+- [ESP IDF vagrant virtual box vm provisioning files](https://github.com/ctag-fh-kiel/esp32-idf-vagrant.git) for quick creation of a developent environment.
+- [Kicad PCB design software](http://kicad-pcb.org/)
