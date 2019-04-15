@@ -124,7 +124,9 @@ In this menu you can download samples.
 If *user* is selected, you can discover your Strämpler using the MDNS name (it announces itself to your local network on WiFi access), current default name is http://ctag-modular . Just navigate with a host PC with your web browser to this address and Strämpler will tell you to upload your own sample files. Currently, only 16 bit signed int raw stereo files are supported. If you cannot access the module through your browser by entering above name you may need to enter its IP address assigned by your router, possibly your network has firewall restrictions.
 
 ## Preset menu
-The Strämpler lets you save up to 900 Preset divided into 30 banks á 30 presets. Banks are persisted onto the sdcard in `JSON` format, located in the folder `/sdcard/banks/`.
+The Strämpler lets you save up to 900 Preset divided into 30 banks á 30 presets. 
+
+Banks are persisted onto the sdcard in `JSON` format, located in the folder `/sdcard/banks/`.
 
 On entering the preset menu you are greeted with the tabs `Presets` and `Banks`
 
