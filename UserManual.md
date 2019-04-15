@@ -138,7 +138,7 @@ On entering the preset menu you are greeted with the tabs `Presets` and `Banks`
     * save current settings to a preset
   * New: 
     * create new preset with current settings
-    * max. 12 character long, unique name
+    * max. 12 characters long, unique name
     * confirm process by selecting **=**
   * Delete: 
     * delete a preset
@@ -153,7 +153,7 @@ On entering the preset menu you are greeted with the tabs `Presets` and `Banks`
     * will always load first preset of bank aswell
   * New:
     * create a new bank
-    * max. 8 character long, unique name
+    * max. 8 characters long, unique name
     * confirm process by selecting **=**
     * a new bank will always be initialized with a default preset
   * Delete:
