@@ -130,7 +130,7 @@ Banks are persisted onto the sdcard in `JSON` format, located in the folder `/sd
 
 On entering the preset menu you are greeted with the tabs `Presets` and `Banks`
 
-* ### Presets
+#### Presets
   This is where you manage the presets of a loaded bank.
   * Load: 
     * load a preset
@@ -146,7 +146,7 @@ On entering the preset menu you are greeted with the tabs `Presets` and `Banks`
   * Reset:
     * reset current settings to default settings
   
-* ### Banks 
+#### Banks 
   This is where you manage your banks.
   * Load:
     * load a bank
