@@ -6,7 +6,7 @@
 Navigate all menus with the rotary encoder. Enter/leave a menu with either a long push (main menus) or a short push (sub menus) of the rotary encoder button.
 
 ### Hardware
-tbd
+tbc
 
 ## Configuration
 In order to be able to use the freesound.org connectivity and the custom sound upload option, you need to setup the WiFi connectivity of your module. You can do this by navigating to the ```More->Settings``` menu.
@@ -143,7 +143,7 @@ On entering the preset menu you are greeted with the tabs `Presets` and `Banks`
     * confirm process by selecting **=**
   * Delete: 
     * delete a preset
-    * **you cannot delete current loaded preset**
+    * **you cannot delete the active preset**
   * Reset:
     * reset current settings to default settings
   
@@ -159,7 +159,7 @@ On entering the preset menu you are greeted with the tabs `Presets` and `Banks`
     * a new bank will always be initialized with a default preset
   * Delete:
     * delete a bank
-    * **you cannot delete current loaded bank**
+    * **you cannot delete the active  bank**
 
 ## More menu
 tbd (Phillip)
