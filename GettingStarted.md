@@ -47,10 +47,7 @@ After that you should see a screen in your terminal which looks like this:
     - Serial flasher config
         - 2Mbaud rate, compressed upload, QIO, 80MHz, 16MB
     - Straempler
-        - Set time zone
-        - Set correct pins for the encoder, swap if behaviour is inverted, depends on used rotary encoder
-            - Encoder A pin 33 (default setting)
-            - Encoder B pin 35 (default setting)
+        - Set correct pins for the encoder, swap if rotation behaviour is inverted, depends on used rotary encoder.
     - Partition table
         - Custom, set app size to 2M (custom partition.csv included in repo)
     - Compiler options
