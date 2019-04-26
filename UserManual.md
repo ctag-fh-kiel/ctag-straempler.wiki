@@ -162,5 +162,34 @@ On entering the preset menu you are greeted with the tabs `Presets` and `Banks`
     * **you cannot delete the active  bank**
 
 ## More menu
-tbd (Phillip)
+### Settings
+
+This is the submenu to configure general settings. Having a IoT capable device you would want to configure the WiFi-Settings aswell as the freesound access token, so the Strämpler can be used to its full potential. 
+
+* SSID
+  * Set your WiFi-SSID
+* Password
+  * Set your WiFi-Password
+* Api Key
+  * Set your [Freesound access token](https://freesound.org/docs/api/authentication.html)
+* Timezone
+  * Set your time zone (CET +/- 12), used for time stamping auf audio files
+
+The *Input-Menu*: Selecting *SSID*, *Password* or *Api Key* will prompt you with a new menu, in which you'll be able to input the chosen setting.
+
+Available actions:
+
+* Rotating
+  * Gives you the next number/character
+  * Ordered: **=** -> numbers -> letters -> special characters 
+* Short press
+  * Confirms character
+* Long press
+  * Gives upper case of chosen letter
+* Character **=** 
+  * Confirms input and returns to settings menu
+* Character **^** 
+  * Leaves menu without confirming input
+* Character **<** 
+  * Deletes character
 
