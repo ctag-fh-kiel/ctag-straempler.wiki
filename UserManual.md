@@ -6,7 +6,9 @@
 Navigate all menus with the rotary encoder. Enter/leave a menu with either a long push (main menus) or a short push (sub menus) of the rotary encoder button.
 
 ### Hardware
-tbc
+Strämpler has a stereo audio input (to the lower left), a stereo output (next to the input), two trigger inputs (below the trigger buttons) and eight CV inputs (lower right block of jacks). The menu can be navigated with a rotary encoder (right from the display). The audio in level can be adjusted with a potentiometer just above the audio in jacks. Sounds can be triggered either using external trigger voltage (e.g. pulses 0V...5V) or the trigger buttons. Sound parameters can be tweaked using external CV. Those eight inputs are assignable through a modulation matrix to various different parameters. CV in 1+2 accept -1.5V...5V input voltage range, CV3+4 go from -5V...+5V, CV5-8 are unipolar going from 0V...5V. CV5-8 are also adjustable in conjunction with the 4 potentiometers above the jack section. A WiFi antenna is located at the top right corner.
+
+![Strämpler harware UI](img/straempler-ui.jpg)
 
 ## Configuration
 In order to be able to use the freesound.org connectivity and the custom sound upload option, you need to setup the WiFi connectivity of your module. You can do this by navigating to the ```More->Settings``` menu.
