@@ -18,4 +18,4 @@ See the [Getting Started](GettingStarted) guide.
 - [Espressif ESP32 Wrover Chip (16MB flash, 8MB ram)](https://www.espressif.com/sites/default/files/documentation/espressif_products_ordering_information_en.pdf)
 - [Espressif ESP32 IDF](https://github.com/ctag-fh-kiel/esp-idf.git). Use our IDF fork, as some components need adaptations, such as fatfs for fast seeking.
 - [ESP IDF vagrant virtual box vm provisioning files](https://github.com/ctag-fh-kiel/esp32-idf-vagrant.git) for quick creation of a developent environment.
-- [Kicad PCB design software](http://kicad-pcb.org/)
+- [KiCad PCB design software](http://kicad-pcb.org/)
