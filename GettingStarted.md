@@ -1,7 +1,7 @@
 # CTAG Strämpler Get Started Developing
 
 ## Hardware
-Building your hardware will be explained in the [Wiki of the PCB repository]().
+Building your hardware will be explained in the [Wiki of the PCB repository](https://github.com/ctag-fh-kiel/esp32-eurorack-audio).
 
 ## Software
 
