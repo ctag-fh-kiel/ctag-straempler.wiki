@@ -37,7 +37,7 @@ git submodule update --init --recursive
 After this you can move on.
 
 ### ESP-IDF configuration (this is needed to compile the code the right way):
-The repository contains the file *sdkconfig* which contains the correct IDF project configuration. Still, you may want to check that everything works correctly with the following steps. It is also required to do a *"make menuconfig"* once you compile for the first time or change the ESP-IDF.
+The repository contains the file *sdkconfig* which contains the correct IDF project configuration. Still, you may want to check that everything is set correctly with the following steps. It is also required to do a *"make menuconfig"* once you compile for the first time or change the ESP-IDF.
 - make menuconfig
     - Serial flasher config
         - 2Mbaud rate, compressed upload, QIO, 80MHz, 16MB
