@@ -36,15 +36,8 @@ git submodule update --init --recursive
 
 After this you can move on.
 
-### Make Menuconfig
-Before you are able to flash your hardware board for the first time you have to make sure everything is set up correctly. To achieve this navigate to your project folder and start the terminal. Then type: ```make menuconfig```
-
-After that you should see a screen in your terminal which looks like this: 
-
-![Menuconfig Screen](img/menuconfig.png)
-
 ### ESP-IDF configuration (this is needed to compile the code the right way):
-The repository contains the file *sdkconfig* which contains the correct IDF project configuration. Still, you may want to check that everything works correctly with the following steps. It is also required to do a make menuconfig once you compile for the first time or change the ESP-IDF.
+The repository contains the file *sdkconfig* which contains the correct IDF project configuration. Still, you may want to check that everything works correctly with the following steps. It is also required to do a *"make menuconfig"* once you compile for the first time or change the ESP-IDF.
 - make menuconfig
     - Serial flasher config
         - 2Mbaud rate, compressed upload, QIO, 80MHz, 16MB
