@@ -6,8 +6,8 @@ See [readme.md](https://github.com/ctag-fh-kiel/ctag-straempler) of the source r
 ## CTAG Strämpler User Manual
 See the [User Manual](UserManual).
 
-## Get started developing
-See the [Getting Started](GettingStarted) guide.
+## Build instructions / getting started developing
+See the [Build Instructions / Getting Started Developing](GettingStarted) guide.
 
 ## Further links
 - [Demonstration videos on YouTube](https://youtu.be/zmj8tKPHV8g)
