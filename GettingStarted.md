@@ -8,6 +8,9 @@ Building your hardware will be explained in the [Wiki of the PCB repository](htt
 ### Setup your software development environment
 You can either follow the steps on [ESP-IDF](https://docs.espressif.com/projects/esp-idf/en/latest/get-started/index.html) to create your development environment or use this [Vagrant file](https://github.com/ctag-fh-kiel/esp32-idf-vagrant.git) to create a ready made virtual box vm which includes ESP-IDF, VS Code and some libs.
 
+### Flashing pre-built binaries
+If you do not want to compile your own binaries (steps below) you can alternatively flash the binary files included in the [bin directory](https://github.com/ctag-fh-kiel/ctag-straempler/tree/master/bin) of the source repository. You will need esptool.py up and running (see step above). The shell script flash.sh illustrates the commands needed for flashing, on Linux you may simply execute it by ``` ./flash.sh ``` .
+
 ### Installing / replacing standard ESP-IDF
 We use a modified version of ESP-IDF which enables fatfs fastseek to be able to fluently stream large audio files. This modified version is available [here](https://github.com/ctag-fh-kiel/esp-idf). We try to track ESP-IDF master branch to stay bleeding edge. Steps involved:
 
